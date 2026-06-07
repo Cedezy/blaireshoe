@@ -10,6 +10,8 @@ import ProductDetails from './pages/ProductDetails'
 import Cart from './pages/Cart'
 import About from './pages/About'
 import Contact from './pages/Contact'
+import Login from './pages/Login'
+import Signup from './pages/Signup'
 
 export default function App() {
   return (
@@ -26,6 +28,8 @@ export default function App() {
                   <Route path="cart" element={<Cart />} />
                   <Route path="about" element={<About />} />
                   <Route path="contact" element={<Contact />} />
+                  <Route path="login" element={<Login/>} />
+                  <Route path="signup" element={<Signup/>} />
                 </Route>
               </Routes>
             </BrowserRouter>

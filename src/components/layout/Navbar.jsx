@@ -12,6 +12,8 @@ const navLinks = [
   { to: '/shop', label: 'Shop' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
+  { to: '/login', label: 'Login' },
+  { to: '/signup', label: 'Signup' },
 ]
 
 export default function Navbar() {
